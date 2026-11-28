@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T02:27:12.647Z",
+  "updatedAt": "2026-11-28T03:32:31.469Z",
   "agents": [
     {
       "id": "intraday-signal-trader",
@@ -28,7 +28,7 @@
       "task": "Updating pivot engine data",
       "source": "inferred",
       "reportedAt": null,
-      "lastActive": "2026-11-28T02:27:12.647Z",
+      "lastActive": "2026-11-28T03:32:31.469Z",
       "taskSince": "2026-11-28T02:27:12.647Z"
     },
     {
@@ -48,7 +48,7 @@
       "task": "Standing by for Sid",
       "source": "inferred",
       "reportedAt": null,
-      "lastActive": "2026-11-28T02:27:12.647Z",
+      "lastActive": "2026-11-28T03:32:31.469Z",
       "taskSince": "2026-11-28T02:27:12.647Z"
     },
     {
@@ -184,12 +184,12 @@
     {
       "id": "6c94624b-cff0-445d-acf3-76a7780c90f3",
       "name": "Asset Manager",
-      "status": "idle",
-      "task": "Waiting for first check-in",
+      "status": "working",
+      "task": "Asset data pipeline upkeep",
       "source": "inferred",
       "reportedAt": null,
-      "lastActive": null,
-      "taskSince": "2026-11-28T02:27:03.759Z"
+      "lastActive": "2026-11-28T03:32:31.469Z",
+      "taskSince": "2026-11-28T03:32:31.469Z"
     }
   ],
   "events": [
@@ -202,6 +202,16 @@
       "time": "2026-11-28T02:27:12.647Z",
       "agentId": "pro-trader",
       "text": "Pivot engine files refreshed"
+    },
+    {
+      "time": "2026-11-28T03:32:31.469Z",
+      "agentId": "6c94624b-cff0-445d-acf3-76a7780c90f3",
+      "text": "Asset data pipeline upkeep"
+    },
+    {
+      "time": "2026-11-28T03:32:31.469Z",
+      "agentId": "pro-trader",
+      "text": "Updating pivot engine data"
     }
   ]
 }
