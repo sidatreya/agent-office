@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T12:27:15.525Z",
+  "updatedAt": "2026-12-13T13:29:44.114Z",
   "agents": [
     {
       "id": "intraday-signal-trader",
@@ -28,7 +28,7 @@
       "task": "Updating pivot engine data",
       "source": "inferred",
       "reportedAt": null,
-      "lastActive": "2026-12-13T12:27:15.525Z",
+      "lastActive": "2026-12-13T13:29:44.114Z",
       "taskSince": "2026-12-13T03:27:29.972Z"
     },
     {
@@ -48,7 +48,7 @@
       "task": "Standing by for Sid",
       "source": "inferred",
       "reportedAt": null,
-      "lastActive": "2026-12-13T12:27:15.525Z",
+      "lastActive": "2026-12-13T13:29:44.114Z",
       "taskSince": "2026-12-13T03:27:29.972Z"
     },
     {
