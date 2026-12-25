@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T09:32:07.250Z",
+  "updatedAt": "2026-12-25T10:26:28.760Z",
   "agents": [
     {
       "id": "intraday-signal-trader",
@@ -48,7 +48,7 @@
       "task": "Standing by for Sid",
       "source": "inferred",
       "reportedAt": null,
-      "lastActive": "2026-12-25T09:32:07.250Z",
+      "lastActive": "2026-12-25T10:26:28.760Z",
       "taskSince": "2026-12-25T02:27:14.164Z"
     },
     {
