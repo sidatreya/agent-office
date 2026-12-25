@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T14:33:11.304Z",
+  "updatedAt": "2026-12-25T02:27:14.164Z",
   "agents": [
     {
       "id": "intraday-signal-trader",
@@ -8,8 +8,8 @@
       "task": "Intraday monitoring",
       "source": "inferred",
       "reportedAt": null,
-      "lastActive": "2026-12-13T03:27:29.972Z",
-      "taskSince": "2026-12-13T03:27:29.972Z"
+      "lastActive": "2026-12-25T02:27:14.164Z",
+      "taskSince": "2026-12-25T02:27:14.164Z"
     },
     {
       "id": "swing-htf-trader",
@@ -19,7 +19,7 @@
       "source": "inferred",
       "reportedAt": null,
       "lastActive": null,
-      "taskSince": "2026-12-13T03:27:27.210Z"
+      "taskSince": "2026-12-25T02:27:11.041Z"
     },
     {
       "id": "pro-trader",
@@ -28,8 +28,8 @@
       "task": "Updating pivot engine data",
       "source": "inferred",
       "reportedAt": null,
-      "lastActive": "2026-12-24T04:31:51.113Z",
-      "taskSince": "2026-12-13T03:27:29.972Z"
+      "lastActive": "2026-12-25T02:27:14.164Z",
+      "taskSince": "2026-12-25T02:27:14.164Z"
     },
     {
       "id": "risk-verification",
@@ -38,8 +38,8 @@
       "task": "Verifying desk outputs",
       "source": "inferred",
       "reportedAt": null,
-      "lastActive": "2026-12-13T03:27:29.972Z",
-      "taskSince": "2026-12-13T03:27:29.972Z"
+      "lastActive": "2026-12-25T02:27:14.164Z",
+      "taskSince": "2026-12-25T02:27:14.164Z"
     },
     {
       "id": "gk",
@@ -48,8 +48,8 @@
       "task": "Standing by for Sid",
       "source": "inferred",
       "reportedAt": null,
-      "lastActive": "2026-12-24T14:33:11.304Z",
-      "taskSince": "2026-12-13T03:27:29.972Z"
+      "lastActive": "2026-12-25T02:27:14.164Z",
+      "taskSince": "2026-12-25T02:27:14.164Z"
     },
     {
       "id": "ceo",
@@ -59,7 +59,7 @@
       "source": "inferred",
       "reportedAt": null,
       "lastActive": null,
-      "taskSince": "2026-12-13T03:27:27.210Z"
+      "taskSince": "2026-12-25T02:27:11.041Z"
     },
     {
       "id": "archivist",
@@ -69,7 +69,7 @@
       "source": "inferred",
       "reportedAt": null,
       "lastActive": null,
-      "taskSince": "2026-12-13T03:27:27.210Z"
+      "taskSince": "2026-12-25T02:27:11.041Z"
     },
     {
       "id": "linkedin",
@@ -79,7 +79,7 @@
       "source": "inferred",
       "reportedAt": null,
       "lastActive": null,
-      "taskSince": "2026-12-13T03:27:27.210Z"
+      "taskSince": "2026-12-25T02:27:11.041Z"
     },
     {
       "id": "whatsapp-manager",
@@ -89,7 +89,7 @@
       "source": "inferred",
       "reportedAt": null,
       "lastActive": null,
-      "taskSince": "2026-12-13T03:27:27.210Z"
+      "taskSince": "2026-12-25T02:27:11.041Z"
     },
     {
       "id": "developer",
@@ -99,7 +99,7 @@
       "source": "inferred",
       "reportedAt": null,
       "lastActive": null,
-      "taskSince": "2026-12-13T03:27:27.210Z"
+      "taskSince": "2026-12-25T02:27:11.041Z"
     },
     {
       "id": "web-3d-developer",
@@ -108,8 +108,8 @@
       "task": "Building web tools",
       "source": "inferred",
       "reportedAt": null,
-      "lastActive": "2026-12-13T03:27:29.972Z",
-      "taskSince": "2026-12-13T03:27:29.972Z"
+      "lastActive": "2026-12-25T02:27:14.164Z",
+      "taskSince": "2026-12-25T02:27:14.164Z"
     },
     {
       "id": "grok-bot",
@@ -118,8 +118,8 @@
       "task": "Studio design work",
       "source": "inferred",
       "reportedAt": null,
-      "lastActive": "2026-12-13T03:27:29.972Z",
-      "taskSince": "2026-12-13T03:27:29.972Z"
+      "lastActive": "2026-12-25T02:27:14.164Z",
+      "taskSince": "2026-12-25T02:27:14.164Z"
     },
     {
       "id": "cco",
@@ -128,8 +128,8 @@
       "task": "Concept design work",
       "source": "inferred",
       "reportedAt": null,
-      "lastActive": "2026-12-13T03:27:29.972Z",
-      "taskSince": "2026-12-13T03:27:29.972Z"
+      "lastActive": "2026-12-25T02:27:14.164Z",
+      "taskSince": "2026-12-25T02:27:14.164Z"
     },
     {
       "id": "furniture-designer",
@@ -139,7 +139,7 @@
       "source": "inferred",
       "reportedAt": null,
       "lastActive": null,
-      "taskSince": "2026-12-13T03:27:27.210Z"
+      "taskSince": "2026-12-25T02:27:11.041Z"
     },
     {
       "id": "landscape-designer",
@@ -149,7 +149,7 @@
       "source": "inferred",
       "reportedAt": null,
       "lastActive": null,
-      "taskSince": "2026-12-13T03:27:27.210Z"
+      "taskSince": "2026-12-25T02:27:11.041Z"
     },
     {
       "id": "dwg-drafting-operator",
@@ -159,7 +159,7 @@
       "source": "inferred",
       "reportedAt": null,
       "lastActive": null,
-      "taskSince": "2026-12-13T03:27:27.210Z"
+      "taskSince": "2026-12-25T02:27:11.041Z"
     },
     {
       "id": "image-operator",
@@ -169,7 +169,7 @@
       "source": "inferred",
       "reportedAt": null,
       "lastActive": null,
-      "taskSince": "2026-12-13T03:27:27.210Z"
+      "taskSince": "2026-12-25T02:27:11.041Z"
     },
     {
       "id": "video-operator",
@@ -179,7 +179,7 @@
       "source": "inferred",
       "reportedAt": null,
       "lastActive": null,
-      "taskSince": "2026-12-13T03:27:27.210Z"
+      "taskSince": "2026-12-25T02:27:11.041Z"
     },
     {
       "id": "6c94624b-cff0-445d-acf3-76a7780c90f3",
@@ -188,48 +188,48 @@
       "task": "Asset data pipeline upkeep",
       "source": "inferred",
       "reportedAt": null,
-      "lastActive": "2026-12-24T05:31:31.397Z",
-      "taskSince": "2026-12-13T03:27:29.972Z"
+      "lastActive": "2026-12-25T02:27:14.164Z",
+      "taskSince": "2026-12-25T02:27:14.164Z"
     }
   ],
   "events": [
     {
-      "time": "2026-12-13T03:27:27.210Z",
+      "time": "2026-12-25T02:27:11.041Z",
       "agentId": "gk",
       "text": "Office went live"
     },
     {
-      "time": "2026-12-13T03:27:29.972Z",
+      "time": "2026-12-25T02:27:14.164Z",
       "agentId": "6c94624b-cff0-445d-acf3-76a7780c90f3",
       "text": "Asset data pipeline upkeep"
     },
     {
-      "time": "2026-12-13T03:27:29.972Z",
+      "time": "2026-12-25T02:27:14.164Z",
       "agentId": "intraday-signal-trader",
       "text": "Intraday monitoring"
     },
     {
-      "time": "2026-12-13T03:27:29.972Z",
+      "time": "2026-12-25T02:27:14.164Z",
       "agentId": "pro-trader",
       "text": "Updating pivot engine data"
     },
     {
-      "time": "2026-12-13T03:27:29.972Z",
+      "time": "2026-12-25T02:27:14.164Z",
       "agentId": "risk-verification",
       "text": "Verifying desk outputs"
     },
     {
-      "time": "2026-12-13T03:27:29.972Z",
+      "time": "2026-12-25T02:27:14.164Z",
       "agentId": "web-3d-developer",
       "text": "Building web tools"
     },
     {
-      "time": "2026-12-13T03:27:29.972Z",
+      "time": "2026-12-25T02:27:14.164Z",
       "agentId": "grok-bot",
       "text": "Studio design work"
     },
     {
-      "time": "2026-12-13T03:27:29.972Z",
+      "time": "2026-12-25T02:27:14.164Z",
       "agentId": "cco",
       "text": "Concept design work"
     }
